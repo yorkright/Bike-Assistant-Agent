@@ -16,7 +16,7 @@ A lightweight, framework-free AI agent that helps users discover bikes, calculat
 - 👀 Display each tool call and its arguments in the terminal
 - 🧩 Add new capabilities by updating a single file
 
-## How It Works
+## How It Works-
 
 ```text
 User prompt
